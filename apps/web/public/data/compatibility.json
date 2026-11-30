@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T04:13:16.683Z",
-  "reportLatencySeconds": 83142,
+  "generatedAt": "2026-11-30T05:25:58.095Z",
+  "reportLatencySeconds": 85436,
   "status": "probing",
   "target": {
     "runtime": "browserpod",
@@ -10,12 +10,12 @@
   },
   "artifact": {
     "package": "openclaw",
-    "version": "2026.11.10",
-    "integrity": "sha512-/FKDjxY1ZdUSXHx1a9b4EUpPRZywM3uv4181g22XImJfp/5+h+fFUZ7B7HthNrdYzq//05zH0Yf7mefzIlWFaQ==",
-    "upstreamPublishedAt": "2026-11-25T05:07:34.288Z",
+    "version": "2026.11.12",
+    "integrity": "sha512-YI/DYLQ3t59tMQoWcePggR0X56QUu7odOQf1wj4uNUURjPqdMuUktnxr+E/JKD3zM9NVlgOZwXNubyzGqv+3Hg==",
+    "upstreamPublishedAt": "2026-11-29T05:42:01.746Z",
     "nodeEngine": ">=24.16.0 <25 || >=26.1.0",
-    "tarballBytes": 110913913,
-    "unpackedBytes": 305703603,
+    "tarballBytes": 111003962,
+    "unpackedBytes": 305809495,
     "directDependencyCount": 76,
     "directDependencies": [
       {
@@ -128,7 +128,7 @@
       },
       {
         "name": "@openclaw/ai",
-        "spec": "2026.11.10",
+        "spec": "2026.11.12",
         "resolvedVersion": null,
         "integrity": null
       },
@@ -2796,7 +2796,7 @@
         "publicDeclaration": null,
         "publicRuntime": {
           "path": "dist/gateway/protocol/index.js",
-          "sha256": "sha256-346ea35ef1397e6c805a88fae761ea989ed9d7f3c772a5ee3ce71996c781ce32"
+          "sha256": "sha256-66fba3be27cedfc08d5486057575e6afb761a9bd9a8e6c9dc21c163abad8f431"
         },
         "versionModule": {
           "path": "dist/version-CNIg0CD7.mjs",
@@ -2823,7 +2823,7 @@
       "id": "artifact-pinned",
       "label": "Exact upstream artifact",
       "status": "pass",
-      "detail": "openclaw@2026.11.10 is pinned by version and integrity."
+      "detail": "openclaw@2026.11.12 is pinned by version and integrity."
     },
     {
       "id": "lifecycle-scripts",

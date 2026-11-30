@@ -1,13 +1,13 @@
-// Generated from the exact openclaw@2026.11.10 npm artifact. Do not edit by hand.
+// Generated from the exact openclaw@2026.11.12 npm artifact. Do not edit by hand.
 // Regenerate with: npm run protocol:generate
 
 export const OPENCLAW_GATEWAY_CONTRACT = Object.freeze({
   schemaVersion: 1,
   artifact: Object.freeze({
     package: "openclaw",
-    version: "2026.11.10",
-    integrity: "sha512-/FKDjxY1ZdUSXHx1a9b4EUpPRZywM3uv4181g22XImJfp/5+h+fFUZ7B7HthNrdYzq//05zH0Yf7mefzIlWFaQ==",
-    shasum: "de2d2f67c1bd1256b81d373bbd0af433cf9191f6"
+    version: "2026.11.12",
+    integrity: "sha512-YI/DYLQ3t59tMQoWcePggR0X56QUu7odOQf1wj4uNUURjPqdMuUktnxr+E/JKD3zM9NVlgOZwXNubyzGqv+3Hg==",
+    shasum: "b337a34ee8a1819030f02f451b66524e4bef8346"
   }),
   protocol: Object.freeze({ min: 4, max: 4 }),
   profile: Object.freeze({
@@ -43,8 +43,8 @@ export const OPENCLAW_GATEWAY_CONTRACT = Object.freeze({
     maxPendingRequests: 64
   }),
   sources: Object.freeze({
-    "dist/gateway/protocol/index.js": "sha256-346ea35ef1397e6c805a88fae761ea989ed9d7f3c772a5ee3ce71996c781ce32",
-    "dist/src-4ukgpRDU.mjs": "sha256-e89a1919cf823bb6ef9251ab78f6bd5dc259ce20cee1ee5fefc2d66185df90ff",
+    "dist/gateway/protocol/index.js": "sha256-66fba3be27cedfc08d5486057575e6afb761a9bd9a8e6c9dc21c163abad8f431",
+    "dist/src-7D7yAFBE.mjs": "sha256-474513e11097758a8c827ed6acc502e0ac77f32a7009cca24e8b5acf900e4f5a",
     "dist/logs-chat-CUeTJ2fB.mjs": "sha256-b4cb1cc032280ba0002cc516e7a2738ea7b97ae98e348799523061aef2c3fd7e",
     "dist/primitives-CYTMtVCE.mjs": "sha256-75e8b00222ca2be7f6e23290530bc8da80b816190c3dec6a49a3388d0f131ec8",
     "dist/client-info-Dr3-kuD1.mjs": "sha256-8c09e105039b95c3d2ac08abd4c70748e7d930d512f0b18dafeb2e744ec93d73",
