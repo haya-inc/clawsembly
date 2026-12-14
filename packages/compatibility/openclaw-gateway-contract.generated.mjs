@@ -1,13 +1,13 @@
-// Generated from the exact openclaw@2026.11.10 npm artifact. Do not edit by hand.
+// Generated from the exact openclaw@2026.12.10 npm artifact. Do not edit by hand.
 // Regenerate with: npm run protocol:generate
 
 export const OPENCLAW_GATEWAY_CONTRACT = Object.freeze({
   schemaVersion: 1,
   artifact: Object.freeze({
     package: "openclaw",
-    version: "2026.11.10",
-    integrity: "sha512-/FKDjxY1ZdUSXHx1a9b4EUpPRZywM3uv4181g22XImJfp/5+h+fFUZ7B7HthNrdYzq//05zH0Yf7mefzIlWFaQ==",
-    shasum: "de2d2f67c1bd1256b81d373bbd0af433cf9191f6"
+    version: "2026.12.10",
+    integrity: "sha512-oERunOShJYs4NPndCVGsui/QwZAKuDCgTC8UprOh4tC6Ifk9ZutMIqHVVHlEb8zyBKUyI+MZiyZdmE0V4WEliQ==",
+    shasum: "92757470b3944d41ac26860709ebccc017ec3857"
   }),
   protocol: Object.freeze({ min: 4, max: 4 }),
   profile: Object.freeze({
@@ -43,11 +43,11 @@ export const OPENCLAW_GATEWAY_CONTRACT = Object.freeze({
     maxPendingRequests: 64
   }),
   sources: Object.freeze({
-    "dist/gateway/protocol/index.js": "sha256-346ea35ef1397e6c805a88fae761ea989ed9d7f3c772a5ee3ce71996c781ce32",
-    "dist/src-4ukgpRDU.mjs": "sha256-e89a1919cf823bb6ef9251ab78f6bd5dc259ce20cee1ee5fefc2d66185df90ff",
-    "dist/logs-chat-CUeTJ2fB.mjs": "sha256-b4cb1cc032280ba0002cc516e7a2738ea7b97ae98e348799523061aef2c3fd7e",
-    "dist/primitives-CYTMtVCE.mjs": "sha256-75e8b00222ca2be7f6e23290530bc8da80b816190c3dec6a49a3388d0f131ec8",
-    "dist/client-info-Dr3-kuD1.mjs": "sha256-8c09e105039b95c3d2ac08abd4c70748e7d930d512f0b18dafeb2e744ec93d73",
+    "dist/gateway/protocol/index.js": "sha256-fdc4c59a3f78c70c8c00ab91aa349f20b3dc57f2cbed2d732d6ff03e2815e48f",
+    "dist/src-COLJZT04.mjs": "sha256-e4a91d1501eb41e75e4e1f83accb385bc4ad2f839419586b7ac76fff49dec288",
+    "dist/logs-chat-BCfiRNK3.mjs": "sha256-5476926cbe9f22993ad7c6cf23f64c2142cb1382c479614c2237c7be98054877",
+    "dist/primitives-VBoSEjJR.mjs": "sha256-1240b24ed15effe672635b0576c3173c20c0d4aea370d98499d0b4efd5af3f66",
+    "dist/client-info-gybjKClt.mjs": "sha256-d99276aa1303dd18fe33b39243c7de827532c2c72e77d96b432aa053ce66dbff",
     "dist/version-CNIg0CD7.mjs": "sha256-6772779c020b3e98ca2280627b5eae1b08966246e127e9c9bded6062bee5df4d",
     "dist/device-auth-DG7mDK4P.mjs": "sha256-18e977264d7f640aea6a54c61a1f2fe3c84a2af9da6693f1e0af6773a775816e"
   })
