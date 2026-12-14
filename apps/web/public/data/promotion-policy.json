@@ -1,17 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-26T04:13:31.092Z",
+  "generatedAt": "2026-12-14T05:30:35.838Z",
   "package": "openclaw",
   "decision": "hold",
   "baseline": {
     "channel": "stable",
-    "version": "2026.11.10",
+    "version": "2026.12.10",
     "eligible": false,
     "reasons": [
       "status-not-supported",
       "runtime-evidence-missing",
       "checks-pending",
-      "shrinkwrap-inconsistent"
+      "shrinkwrap-inconsistent",
+      "gateway-contract-incomplete"
     ],
     "observations": {
       "status": "probing",
@@ -23,20 +24,21 @@
         "pending": 15
       },
       "shrinkwrapConsistent": false,
-      "gatewayClassification": "unchanged",
+      "gatewayClassification": "incomplete",
       "dependencyRiskCount": 0,
       "truncatedDependencyRiskCount": 0
     }
   },
   "candidate": {
     "channel": "preview",
-    "version": "2026.11.10-beta.3",
+    "version": "2026.12.12-beta.3",
     "eligible": false,
     "reasons": [
       "status-not-supported",
       "runtime-evidence-missing",
       "checks-pending",
       "shrinkwrap-inconsistent",
+      "gateway-contract-incomplete",
       "dependency-risk-scan-truncated"
     ],
     "observations": {
@@ -49,21 +51,21 @@
         "pending": 15
       },
       "shrinkwrapConsistent": false,
-      "gatewayClassification": "unchanged",
-      "dependencyRiskCount": 1,
-      "truncatedDependencyRiskCount": 1
+      "gatewayClassification": "incomplete",
+      "dependencyRiskCount": 2,
+      "truncatedDependencyRiskCount": 2
     }
   },
   "rollback": {
     "channel": "previous",
-    "version": "2026.11.9",
+    "version": "2026.12.9",
     "eligible": false,
     "reasons": [
       "status-not-supported",
       "runtime-evidence-missing",
       "checks-pending",
       "shrinkwrap-inconsistent",
-      "gateway-contract-breaking",
+      "gateway-contract-incomplete",
       "dependency-risk-scan-truncated"
     ],
     "observations": {
@@ -76,9 +78,9 @@
         "pending": 15
       },
       "shrinkwrapConsistent": false,
-      "gatewayClassification": "breaking",
-      "dependencyRiskCount": 30,
-      "truncatedDependencyRiskCount": 30
+      "gatewayClassification": "incomplete",
+      "dependencyRiskCount": 1,
+      "truncatedDependencyRiskCount": 1
     }
   }
 }
